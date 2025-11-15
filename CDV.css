@@ -1,0 +1,111 @@
+/* Conteneur principal */
+.cdv-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  height: 100vh;
+  background: linear-gradient(135deg, #020817, #031b3a);
+  color: white;
+  position: relative;
+  font-family: "Poppins", sans-serif;
+  overflow: hidden;
+}
+
+/* --------- Zone Gauche (Description) --------- */
+.cdv-left {
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  backdrop-filter: blur(2px);
+}
+
+.cdv-title {
+  font-size: 38px;
+  font-weight: bold;
+  margin-bottom: 25px;
+  text-shadow: 0 0 10px #4a8cff;
+}
+
+.cdv-left h2 {
+  margin-bottom: 10px;
+  color: #7ab8ff;
+  text-shadow: 0 0 6px rgba(122, 184, 255, 0.7);
+}
+
+.cdv-left ul li {
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+
+/* --------- Zone Droite (Image + effet) --------- */
+.cdv-right {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cdv-image {
+  width: 90%;
+  height: 85%;
+  border-radius: 20px;
+  background-image: url("https://images.unsplash.com/photo-1502685104226-ee32379fefbe");
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 0 25px rgba(0, 90, 255, 0.6);
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end; /* bouton Commencer en bas */
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Effet d’apparition */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.97); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Bouton Commencer en bas de l'image */
+.cdv-start {
+  margin-bottom: 20px;
+  width: 200px;
+  padding: 16px 0;
+  font-size: 20px;
+  font-weight: bold;
+  background: rgba(0, 80, 255, 0.75);
+  border: none;
+  color: white;
+  border-radius: 50px;
+  cursor: pointer;
+  backdrop-filter: blur(3px);
+  box-shadow: 0 0 15px rgba(0, 110, 255, 0.8);
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.cdv-start:hover {
+  transform: scale(1.08);
+  background: rgba(0, 110, 255, 0.9);
+}
+
+/* --------- Bouton Retour en bas à gauche --------- */
+.cdv-back {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: rgba(0, 70, 180, 0.7);
+  padding: 10px 20px;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  font-size: 16px;
+  box-shadow: 0 0 10px rgba(0, 90, 255, 0.5);
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.cdv-back:hover {
+  background: rgba(0, 70, 180, 1);
+  transform: scale(1.05);
+}

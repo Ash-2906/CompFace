@@ -1,0 +1,119 @@
+/* Conteneur principal */
+.sv-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  height: 100vh;
+  background: linear-gradient(135deg, #06142e, #0a1a40);
+  color: white;
+  position: relative;
+  font-family: "Poppins", sans-serif;
+  overflow: hidden;
+}
+
+/* Zone gauche : Description */
+.sv-left {
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  backdrop-filter: blur(2px);
+}
+
+.sv-title {
+  font-size: 38px;
+  font-weight: bold;
+  margin-bottom: 25px;
+  text-shadow: 0 0 10px #4eaaff;
+}
+
+.sv-left h2 {
+  margin-bottom: 10px;
+  color: #7ab8ff;
+  text-shadow: 0 0 6px rgba(122, 184, 255, 0.7);
+}
+
+.sv-left p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.sv-left ul {
+  margin-top: 15px;
+  padding-left: 20px;
+}
+
+.sv-left li {
+  margin-bottom: 10px;
+  font-size: 17px;
+}
+
+/* Zone droite : Image + effet */
+.sv-right {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-bottom: 30px;
+}
+
+.sv-image-overlay {
+  width: 90%;
+  height: 85%;
+  background-image: url("https://images.unsplash.com/photo-1506794778202-cad84cf45f1d");
+  background-size: cover;
+  background-position: center;
+  filter: brightness(0.65);
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(0, 90, 255, 0.6);
+  animation: fadeIn 1.5s ease-in-out;
+  padding-bottom: 20px;
+}
+
+/* Bouton Commencer en bas */
+.sv-start {
+  margin-bottom: 20px;
+  width: 220px;
+  padding: 16px 0;
+  font-size: 20px;
+  font-weight: bold;
+  background: rgba(0, 80, 255, 0.75);
+  border: none;
+  color: white;
+  border-radius: 50px;
+  cursor: pointer;
+  backdrop-filter: blur(3px);
+  box-shadow: 0 0 15px rgba(0, 110, 255, 0.8);
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.sv-start:hover {
+  transform: scale(1.08);
+  background: rgba(0, 110, 255, 0.9);
+}
+
+/* Bouton Retour */
+.sv-back {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: rgba(0, 70, 180, 0.7);
+  padding: 10px 20px;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  font-size: 16px;
+  box-shadow: 0 0 10px rgba(0, 90, 255, 0.5);
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.sv-back:hover {
+  background: rgba(0, 70, 180, 1);
+  transform: scale(1.05);
+}
